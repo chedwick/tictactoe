@@ -27,6 +27,17 @@ opponent at three difficulties, then internet multiplayer via WebRTC—without a
 custom game server. Implementation follows the planning docs; application code
 lands as each phase becomes active.
 
+## Running it
+
+Requires Node.js. Built with TypeScript (no UI framework), Vite and Vitest.
+
+```sh
+npm install
+npm run dev     # local dev server
+npm test        # unit tests
+npm run build   # type-check and build to dist/
+```
+
 ## Planning docs
 
 Start here: [docs/planning/index.md](docs/planning/index.md)

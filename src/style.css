@@ -1,0 +1,81 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+  background: #fafafa;
+}
+
+body {
+  margin: 0;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+h1,
+.status {
+  margin: 0;
+}
+
+.status {
+  font-size: 1.25rem;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 0.5rem;
+  width: min(90vw, 24rem);
+  aspect-ratio: 1;
+}
+
+button {
+  font: inherit;
+  border: 2px solid #555;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button:focus-visible {
+  outline: 4px solid #7a3fc4;
+  outline-offset: 2px;
+}
+
+.cell {
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+  font-size: min(18vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.cell[aria-disabled='true'] {
+  cursor: default;
+}
+
+.cell[data-mark='X'] {
+  color: #0b57a4;
+}
+
+.cell[data-mark='O'] {
+  color: #b3261e;
+}
+
+.cell.winning {
+  background: #ffe08a;
+  border-color: #1a1a1a;
+  border-width: 4px;
+}
+
+.new-game {
+  padding: 0.75rem 1.5rem;
+}
